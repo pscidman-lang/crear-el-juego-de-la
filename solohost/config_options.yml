@@ -1,0 +1,7 @@
+title: "Crear El Juego De La"
+eyebrow: SoloHost App
+description: "Crear el juego de la oca con temática del camino de santiago. Pudiendo escoger entre los distintos caminos como tablero, francés, inglés,etc,... con sonidos,e imágenes inspiradas en los pueblos por los que pasa"
+footer_hint: "Only enter required secrets (at most 2). Other settings use safe defaults."
+output_file: .env
+after_save: "Settings saved. Start the app from SoloHost."
+fields: []
